@@ -54,6 +54,13 @@ const daftarProyek = [
     deskripsi: "Aplikasi untuk mendengarkan musik di playlist favoritku.",
     foto: "SoundScape.jpg",
     link: "https://aliffirmansyahyogya3-dot.github.io/SoundScape/"
+  },
+   {
+    judul: "The Origin of Species",
+    kategori: "Simulasi",
+    deskripsi: "melihat garis nenek moyang homo sapiens .",
+    foto: "species.jpg",
+    link: "https://aliffirmansyahyogya3-dot.github.io/The_Origin_of_Species/"
   }
   // Tambahkan proyek baru di bawah ini (jangan lupa tanda koma di atasnya)
 ];
